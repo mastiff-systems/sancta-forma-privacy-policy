@@ -1,8 +1,8 @@
-# sancta-forma-privacy-policy
+# Sancta Forma Privacy Policy
 
-**Last updated:** December 7, 2026
+**Last updated:** December 8, 2026
 
-This policy explains how **Sancta Forma** (the "Game"), developed by **Bitrograde** ("we", "us"), handles your information. It applies to all versions of the Game: iPhone, Windows and Steam (including Steam Deck).
+This policy explains how **Sancta Forma** (the "Game"), developed by **Bitrograde** ("we", "us"), handles your information. It applies to all versions of the Game: iPhone, Android, Windows and Steam (including Steam Deck).
 
 ## Summary
 
@@ -15,7 +15,7 @@ The Game saves the following on your device so you can continue where you left o
 - **Game progress:** which levels you have completed and which tutorials you have seen
 - **Settings:** volume, display, and control preferences
 
-This data never leaves your device and is never sent to us or to any third party. We cannot see or access it. If you delete the Game, this data is deleted too. On iPhone and iPad it may be included in your device backups (for example iCloud Backup), which are managed by Apple under its own privacy policy.
+This data never leaves your device and is never sent to us or to any third party. We cannot see or access it. If you delete the Game, this data is deleted too. On iPhone and iPad it may be included in your device backups (for example iCloud Backup), which are managed by Apple under its own privacy policy. On Android, the Game's data is excluded from device backups.
 
 ## Information we do not collect
 
@@ -31,9 +31,9 @@ The Game does not connect to the internet, does not use cookies, does not track 
 
 ## Platform providers
 
-You get the Game through a platform such as the Apple App Store or Steam. These platforms may collect information about your purchase and your use of their services under their own privacy policies, which we do not control. Apple's privacy policy is available at <https://www.apple.com/legal/privacy/>.
+You get the Game through a platform such as the Apple App Store, Google Play, or Steam. These platforms may collect information about your purchase and your use of their services under their own privacy policies, which we do not control. Apple's privacy policy is available at <https://www.apple.com/legal/privacy/>. Google's privacy policy is available at <https://policies.google.com/privacy>.
 
-If you have chosen to share diagnostics with app developers in your device settings, Apple may give us anonymous crash and usage statistics. These do not identify you.
+If you have chosen to share diagnostics with app developers in your device settings, Apple or Google may give us anonymous crash and usage statistics. These do not identify you.
 
 ## Children's privacy
 
